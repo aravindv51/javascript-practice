@@ -37,6 +37,13 @@ if (x == y)
 else 
     console.log(`${x} is not equal to ${y}`),
     console.log("this will also executes");
+
+// HOWEVER, YOU CAN USE COMMAS ONLY IN BETWEEN EXPRESSIONS. NOT IN OTHER CASES LIKE STATEMENTS
+// expressions - its anything that produces a value (it can be undefined too). even function call which returns something is an expression
+// statements - these are key words for control, these doesnot return value. eg: break, continue, return, if, for, while etc..
+// here console.log() is some function and it evaluates to a value i.e. it returns undefined. so it is an expression
+// clg("hi"), break; -  this statement gives error because break is not an expression, its a statement
+
 */
 
 /* 
